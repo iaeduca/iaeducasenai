@@ -18,3 +18,9 @@
 - [x] 11. Documentar tipos de commits alinhados com SDD (feat, fix, docs, style, refactor, test, chore, perf).
 - [x] 12. Adicionar exemplos práticos para IA Educa Hub.
 
+## Fase 4: Workflow de Commits e Pushs (Concluída)
+- [x] 13. Criar `docs/sdd/WORKFLOW.md` com regras de timing.
+- [x] 14. Documentar Regra 1: QUANDO fazer commits (tarefa atômica concluída).
+- [x] 15. Documentar Regra 2: QUANDO fazer pushs (feature completa + docs).
+- [x] 16. Documentar Regra 3: Fluxo SDD define naturalmente o timing.
+

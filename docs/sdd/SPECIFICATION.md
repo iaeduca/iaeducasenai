@@ -10,6 +10,7 @@ Plataforma para professores do Senai Bahia com letramento digital, catálogo de 
 - **RF04 - Dashboard Redirect:** Página com botão que redireciona para o Streamlit externo.
 - **RF05 - Paleta Unificada:** Ambos (site e dashboard) devem usar a mesma paleta de cores SENAI.
 - **RF06 - Diretrizes de Desenvolvimento:** Commits devem seguir Conventional Commits com documentação em `COMMIT_CONVENTION.md`.
+- **RF07 - Workflow de Commits e Pushs:** Processo claro para QUANDO fazer commits e pushs, alinhado com ciclo SDD.
 
 ## 3. Dados
 Conteúdos geridos via arquivos Markdown (`.md`) no repositório.

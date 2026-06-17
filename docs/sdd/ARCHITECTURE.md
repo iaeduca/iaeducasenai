@@ -35,3 +35,10 @@
 - **Documento:** `.github/CONTRIBUTING.md`
 - **Fluxo:** Fork → Branch → Commit → PR
 - **Revisor:** Mantenedores do projeto
+
+### Workflow (Commit/Push Timing)
+- **Documento:** `docs/sdd/WORKFLOW.md`
+- **Regra 1:** Commit após tarefa atômica concluída (código funcional)
+- **Regra 2:** Push após feature completa + docs sincronizadas
+- **Regra 3:** Fluxo SDD (Spec → Impl → Commit → Push) define timing
+- **Checklist:** Pré-commit e pré-push obrigatórios

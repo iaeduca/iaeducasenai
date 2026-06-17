@@ -137,14 +137,25 @@ Quando implementado `.commitlintrc.json`, commits serão validados automaticamen
 
 Até lá, revise manualmente antes de fazer push.
 
-## 10. Recursos Adicionais
+## 10. Workflow: Timing de Commits e Pushs
+
+Ver [WORKFLOW.md](WORKFLOW.md) para:
+- Regra 1: QUANDO fazer commits
+- Regra 2: QUANDO fazer pushs
+- Regra 3: Fluxo SDD alinhado com timing
+- Checklists pré-commit e pré-push
+- Exemplos práticos
+
+## 11. Recursos Adicionais
 
 - **Conventional Commits:** https://www.conventionalcommits.org/
 - **SemVer:** https://semver.org/lang/pt_BR/
 - **Commitizen:** Ferramenta interativa para commits (opcional)
+- **WORKFLOW.md:** Guia de timing para commits e pushs
 
 ---
 
 **Última atualização:** 2026-06-17  
 **Mantido por:** Agente SDD  
-**Status:** Ativo desde Fase 3 do TASKS.md
+**Status:** Ativo desde Fase 3 do TASKS.md  
+**Complementado por:** docs/sdd/WORKFLOW.md (Fase 4)
