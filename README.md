@@ -8,6 +8,10 @@ O projeto **IA Educa** transforma dados de pesquisa de docentes em um fluxo estr
 
 O objetivo é identificar, modelar e priorizar as dores dos professores com métricas como frequência, impacto, criticidade, taxa de dor aguda e potencial de automação.
 
+![Diagrama de fluxo de dados do IA Educa](diagrama_dado_iaeduca.png)
+
+Este diagrama mostra o fluxo de dados desde a extração dos dados no Google Forms passando pela modelagem medalhão (Bronze/Silve/Gold) e chegando ao dashboard e as tecnologias utilizadas.
+
 ## O que está incluído
 
 - `\[final\]_IAEduca_Pipeline.ipynb`: notebook principal contendo o pipeline completo.
