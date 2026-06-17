@@ -1,0 +1,66 @@
+{
+  "senai": {
+    "primary": {
+      "name": "Azul Escuro",
+      "hex": "#164194",
+      "rgb": "rgb(22, 65, 148)",
+      "usage": "Headers, títulos principais, backgrounds primários"
+    },
+    "secondary": {
+      "name": "Azul Claro",
+      "hex": "#008BD2",
+      "rgb": "rgb(0, 139, 210)",
+      "usage": "Bordas, acentos, botões secundários"
+    },
+    "accent": {
+      "name": "Vermelho/Laranja",
+      "hex": "#E84910",
+      "rgb": "rgb(232, 73, 16)",
+      "usage": "Botões de ação, highlights, alertas"
+    },
+    "support": {
+      "green": {
+        "name": "Verde",
+        "hex": "#52AE32",
+        "rgb": "rgb(82, 174, 50)",
+        "usage": "Gráficos, indicadores positivos"
+      },
+      "teal": {
+        "name": "Turquesa",
+        "hex": "#6CC2BA",
+        "rgb": "rgb(108, 194, 186)",
+        "usage": "Gráficos, dados secundários"
+      }
+    },
+    "neutral": {
+      "light": {
+        "name": "Cinza Claro",
+        "hex": "#f9fafb",
+        "rgb": "rgb(249, 250, 251)",
+        "usage": "Backgrounds, fondos de cards"
+      },
+      "medium": {
+        "name": "Cinza Médio",
+        "hex": "#666666",
+        "rgb": "rgb(102, 102, 102)",
+        "usage": "Textos secundários"
+      },
+      "dark": {
+        "name": "Cinza Escuro",
+        "hex": "#333333",
+        "rgb": "rgb(51, 51, 51)",
+        "usage": "Textos principais"
+      }
+    }
+  },
+  "cssVariables": {
+    "--color-primary": "#164194",
+    "--color-secondary": "#008BD2",
+    "--color-accent": "#E84910",
+    "--color-support-green": "#52AE32",
+    "--color-support-teal": "#6CC2BA",
+    "--color-neutral-light": "#f9fafb",
+    "--color-neutral-medium": "#666666",
+    "--color-neutral-dark": "#333333"
+  }
+}
