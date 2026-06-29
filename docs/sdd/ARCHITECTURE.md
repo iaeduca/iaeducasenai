@@ -42,3 +42,13 @@
 - **Regra 2:** Push após feature completa + docs sincronizadas
 - **Regra 3:** Fluxo SDD (Spec → Impl → Commit → Push) define timing
 - **Checklist:** Pré-commit e pré-push obrigatórios
+
+## Spec-Driven Development (GitHub Spec Kit)
+
+Este projeto adotará gradualmente o GitHub Spec Kit para estruturar specs avaliáveis que sirvam de contrato entre product e implementação.
+
+- Local das specs: `.github/specs/` (Markdown).
+- Cada spec deve conter: título, contexto, critérios de aceitação, cenários, modelo de dados e notas de teste.
+- Fluxo recomendado: criar spec → revisão (PR) → implementar com referência à spec → testes e CI que validem conformidade básica.
+
+Referência de execução: `docs/sdd/SPEC_KIT_INTEGRATION.md` contém o plano detalhado.

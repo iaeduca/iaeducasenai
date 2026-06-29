@@ -24,3 +24,19 @@
 - [x] 15. Documentar Regra 2: QUANDO fazer pushs (feature completa + docs).
 - [x] 16. Documentar Regra 3: Fluxo SDD define naturalmente o timing.
 
+## Migração para GitHub Spec Kit (Nova)
+- [ ] 17. Criar `docs/sdd/SPEC_KIT_INTEGRATION.md` com plano de adoção.
+- [ ] 18. Criar diretório `.github/specs/` e adicionar specs iniciais (`catalogo`, `prompts`).
+- [ ] 19. Mapear RFs existentes (`docs/sdd/SPECIFICATION.md`) para specs individuais.
+- [ ] 20. Atualizar templates de PR/Checklist para exigir referência a uma spec ao implementar features.
+- [ ] 21. Criar workflow (opcional) para validar formato das specs em PRs.
+- [ ] 22. Seed: criar 3 exemplos de conteúdo para `site/src/content/ferramentas/` baseados na spec `catalogo`.
+
+- [x] 20. Atualizar templates de PR/Checklist para exigir referência a uma spec ao implementar features.
+- [x] 21. Criar workflow (opcional) para validar formato das specs em PRs.
+- [x] 22. Seed: criar 3 exemplos de conteúdo para `site/src/content/ferramentas/` baseados na spec `catalogo`.
+- [x] 23. Criar spec e seed para Biblioteca de Prompts (`.github/specs/prompts.spec.md` e `site/src/content/prompts/`).
+ - [x] 24. Atualizar docs com guia de adoção do Spec Kit (`docs/sdd/SPEC_ADOPTION_GUIDE.md`).
+ - [x] 22. Seed: criar 3 exemplos de conteúdo para `site/src/content/ferramentas/` baseados na spec `catalogo`.
+
+
