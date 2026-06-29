@@ -24,3 +24,14 @@
 - [x] 15. Documentar Regra 2: QUANDO fazer pushs (feature completa + docs).
 - [x] 16. Documentar Regra 3: Fluxo SDD define naturalmente o timing.
 
+## Fase 5: Exportação e Documentação (Atualizada)
+- [x] 17. Ajustar célula `DASHBOARD HTML` para usar layout Flexbox e responsivo (corrigido)
+- [x] 18. Gerar `dashboard_final_v2.html` a partir do notebook e validar inclusão das 14 visualizações (concluído)
+- [x] 19. Revisar CSS de impressão e garantir que o dashboard seja print-friendly (ajustes aplicados no notebook)
+- [x] 20. Atualizar `README.md` com instruções de exportação e impressão (concluído)
+
+Observações:
+- As alterações de exportação foram implementadas no notebook `[final]_IAEduca_Pipeline.ipynb` na célula `DASHBOARD HTML`.
+- O HTML gerado para export é `dashboard_final_v2.html` (localmente gerado durante validação).
+- Próximo passo: criar PR com as alterações do notebook e documentação.
+

@@ -63,6 +63,12 @@ O dashboard e o notebook geram insights chave para as decisões pedagógicas:
 2. Execute as células na ordem, da configuração até a exportação do dashboard.
 3. Ao final, o dashboard HTML é gerado como `dashboard_final_v2.html`.
 
+### Impressão e exportação
+
+- O dashboard exportado foi ajustado para um layout responsivo (Flexbox) garantindo espaço adequado para cada visualização.
+- Regras de impressão foram adicionadas ao CSS (no próprio notebook) para evitar quebras de página desnecessárias e tornar o documento `print-friendly`.
+- Arquivo gerado: `dashboard_final_v2.html`. Se desejar gerar novamente execute as células finais do notebook (`DASHBOARD HTML`) ou rode o notebook completo.
+
 ### Executando localmente via terminal
 
 Se desejar rodar o notebook como script, converta-o para Python ou execute com ferramentas como `jupyter nbconvert` / `papermill`.
